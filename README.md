@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center"> Matheus Oliveira</h1>
 
-<!--
-**MatheusOliveiraPh/MatheusOliveiraPh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?color=FF0000&size=28&center=true&vCenter=true&width=600&lines=Front-end+Developer;Construindo+projetos+reais;Focado+em+evoluir+sempre" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  💻 Código • ⚡ Performance • 🔥 Evolução
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## 🧠 Sobre mim
+
+```js
+const matheus = {
+  foco: "Front-end Development",
+  stack: ["React", "Typescript", "JavaScript"],
+  objetivo: "Criar sistemas inteligentes e impactantes",
+  mentalidade: "Disciplina > motivação"
+}
+```
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+</div>
+
+###
+
