@@ -1,84 +1,107 @@
-<div align="center">
+👨‍💻 Matheus Phillype Oliveira
 
-#  Matheus Oliveira
+Desenvolvedor Full Stack • IA Aplicada • Construindo Produtos Reais
+⸻
 
-### <span style="color:#ff0000;">Construindo projetos reais</span>
+🚀 Sobre Mim
 
-💻 Código • 🚀 Performance • 🔥 Evolução
+Sou estudante de Análise e Desenvolvimento de Sistemas e Desenvolvedor Full Stack em formação.
 
-<img src="https://readme-typing-svg.herokuapp.com/?color=FF0000&size=25&center=true&vCenter=true&width=500&lines=Front-end+Developer;React+%7C+TypeScript+%7C+JavaScript;Criando+soluções+inteligentes;Sempre+evoluindo..." />
+Tenho interesse em Engenharia de Software, Arquitetura de Sistemas, Inteligência Artificial, Automações e desenvolvimento de produtos digitais que resolvam problemas reais.
 
-</div>
+Atualmente estou desenvolvendo o Orbit Fiscal, uma plataforma SaaS para escritórios de contabilidade, aplicando conceitos de desenvolvimento Full Stack, banco de dados, autenticação, segurança e experiência do usuário.
 
----
+⸻
 
-## 🧠 Sobre mim
+🌌 Projeto Principal
 
-```js
-const matheus = {
-  foco: "Front-end Development",
-  stack: ["React", "TypeScript", "JavaScript"],
-  objetivo: "Criar sistemas inteligentes e impactantes",
-  mentalidade: "Disciplina > motivação"
-}
-```
+Orbit Fiscal
 
----
+Plataforma SaaS desenvolvida para modernizar a gestão de escritórios contábeis.
 
-## 🚀 Tecnologias
+Problemas que o sistema busca resolver
 
-<div align="center">
+* WhatsApp utilizado como principal ferramenta operacional
+* Controle de vencimentos realizado em planilhas
+* Falta de visão centralizada da operação
+* Retrabalho causado por clientes
+* Gestão documental descentralizada
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50"/>
+Status
 
-</div>
+🚧 Em desenvolvimento
 
----
+⸻
+🛠️ Tecnologias
 
-## 📊 Stats
+Frontend
 
-<div align="center">
+* React
+* Next.js
+* TypeScript
+* JavaScript
+* HTML5
+* CSS3
+* Tailwind CSS
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MatheusOliveiraPh&show_icons=true&theme=radical&title_color=ff0000&icon_color=ff0000&text_color=ffffff&bg_color=0d1117"/>
+Backend
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOliveiraPh&layout=compact&theme=radical&title_color=ff0000&text_color=ffffff&bg_color=0d1117"/>
+* Node.js
+* APIs REST
+* Supabase
 
-</div>
+Banco de Dados
 
----
+* PostgreSQL
+* SQL
 
-## 🔥 Projetos em destaque
+Inteligência Artificial
 
-🚧 Em construção… (em breve projetos insanos aqui)
+* IA Generativa
+* Prompt Engineering
+* Automação de Processos
+* Agentes de IA
+* Claude Code
+* OpenAI Codex
 
----
+Ferramentas
 
-## 🌐 Contato
+* Git
+* GitHub
+* Vercel
 
-<div align="center">
+⸻
 
-<a href="https://github.com/MatheusOliveiraPh">
-<img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+📈 Estatísticas
 
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MatheusOliveiraPh&show_icons=true&theme=tokyonight"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOliveiraPh&layout=compact&theme=tokyonight"/>
+</p>
 
----
+⸻
 
-## ⚡ Mentalidade
+🎯 Objetivos para 2026
 
-> "Disciplina te leva onde a motivação não chega."
+* 🚀 Lançar o MVP do Orbit Fiscal
+* 💼 Conquistar minha primeira oportunidade como Desenvolvedor Full Stack
+* 🤖 Aprofundar conhecimentos em Inteligência Artificial
+* 🏗️ Construir produtos SaaS utilizados por clientes reais
+* 📚 Evoluir em Arquitetura de Software e Backend
 
----
+⸻
 
-<div align="center">
+📫 Contato
 
-🔥 Sempre evoluindo | Construindo algo grande
+📧 E-mail
+matheusoliveiraphill@gmail.com
 
-</div>
+💼 LinkedIn
+linkedin.com/in/matheus-phillype-oliveira-4492a3416
 
+🐙 GitHub
+github.com/MatheusOliveiraPh
 
+⸻
+
+“Transformando ideias em produtos digitais através de código, aprendizado contínuo e execução.”
